@@ -1,0 +1,48 @@
+name: App idea
+description: Suggest an app that doesn't exist yet
+title: "App idea: "
+labels: ["app idea"]
+body:
+  - type: markdown
+    attributes:
+      value: This repo is public. Leave out passwords, keys and details about your own network.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What the app does, in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem it solves, what already exists, and what is missing from it.
+    validations:
+      required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: Target capabilities
+      description: What the app should be able to do.
+      value: "- [ ] "
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety requirements
+      description: What must never happen, and what the app needs access to.
+  - type: textarea
+    id: questions
+    attributes:
+      label: Open questions
+  - type: textarea
+    id: first-version
+    attributes:
+      label: Suggested first version
+      description: The smallest version worth using.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope for now

@@ -1,0 +1,28 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# App data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# Logs, editors and operating systems
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in an app doesn't work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This repo is public. Remove passwords, keys and details about your own network from logs and screenshots.
+  - type: input
+    id: app
+    attributes:
+      label: App and version
+      description: The app's folder name, and its version or commit.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: Include the steps to reproduce it and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Where it runs
+      description: Hardware and operating system, such as Raspberry Pi 5 with Debian 13.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: text
